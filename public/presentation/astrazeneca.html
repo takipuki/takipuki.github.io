@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+
+    <title> AstraZeneca </title>
+
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-status-bar-style" content="black-translucent" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="dist/reset.css" />
+    <link rel="stylesheet" href="dist/reveal.css" />
+    <link rel="stylesheet" href="dist/theme/solarized.css" id="theme" />
+
+    <!-- Theme used for syntax highlighting of code -->
+    <link rel="stylesheet" href="dist/plugin/highlight/monokai.css" />
+
+    <style>
+    ul {
+      font-size: 1.5rem;
+    }
+    ul ul {
+      list-style-type: circle !important;
+    }
+
+    ul.gap > li {
+      margin-bottom: 1em;
+    }
+
+    ul.right {
+      text-align: right;
+      direction: rtl;
+    }
+    ul.right ul {
+      text-align: right;
+      padding-right: 1.5em;
+    }
+
+    table.no_border,
+    table.no_border tr,
+    table.no_border th,
+    table.no_border td {
+      border: none;
+    }
+
+    table.no_border th {
+      text-align: center;
+    }
+    table.no_border td {
+      font-size: 1.5rem;
+    }
+
+    #trivia {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 0.4s ease, transform 0.4s ease;
+    }
+
+    #trivia.changing {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+
+    </style>
+  </head>
+
+  <body>
+    <div class="reveal">
+      <!-- Any section element inside of this container is displayed as a slide -->
+      <div class="slides">
+
+        <section class="intro">
+          <h1>
+            ASTRAZENECA
+            <p style="font-size: 4rem; opacity: 0.6;"> Fighting a Global Pandemic </p>
+          </h1>
+        </section>
+
+        <section class="taki">
+
+          <section data-auto-animate data-autoslide="2000">
+            <img src="assets/astrazeneca.png" width="80%">
+          </section>
+          <section data-auto-animate>
+            <div style="display: flex; gap: 1em; align-items: center;">
+              <img style="flex: 3;" src="assets/astrazeneca.png" width="100%">
+              <div style="flex: 2; text-align: left;">
+                <p> <b> AstraZeneca </b> </p>
+                <ul style="font-size: 1.5rem;">
+                  <li> pharmaceutical company </li>
+                  <li> makes vaccines <br> (will be important later) </li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <section data-autoslide="2000" data-auto-animate data-auto-animate-id="oxford">
+            <img src="assets/oxford.png" width="60%">
+          </section>
+          <section data-auto-animate data-auto-animate-id="oxford">
+            <div style="display: flex; gap: 1em; align-items: center;">
+              <img style="flex: 3;" src="assets/oxford.png" width="100%">
+              <div style="flex: 2; text-align: left;">
+                <p> <b> University of Oxford </b> </p>
+                <ul style="font-size: 1.5rem;">
+                  <li> some university </li>
+                </ul>
+              </div>
+            </div>
+
+            <div style="left: 60%; bottom: 30%; position: absolute;" class="fragment fade-left">
+              <p> <b> 26 Jan, 2020 </b> </p>
+              <img src="assets/vaccine.png" width="100%">
+            </div>
+          </section>
+
+          <section>
+            <h2> Oxford-AstraZeneca COVID-19 Vaccine </h2>
+            <ul style="display: flex; list-style-type: none; align-items: center; justify-content: center;">
+              <li style="flex: 10; text-align: center;"> <img src="assets/oxford.png"> </li>
+              <li style="flex:  1; text-align: center;"> + </li>
+              <li style="flex: 10; text-align: center;"> <img src="assets/astrazeneca.png"> </li>
+              <li style="flex:  1; text-align: center;"> = </li>
+              <ul style="flex: 10; list-style-type: none !important; font-size: 1.5rem; margin-left: 0.5em;">
+                <li> clinical trials </li>
+                <li> further development </li>
+                <li> global scale manufacturing </li>
+              </ul>
+            </ul>
+          </section>
+
+          <section data-auto-animate data-auto-animate-id="triangle">
+            <h2> Project Management Triangle </h2>
+            <ul>
+              <li class="fragment fade-right" data-fragment-index="1">
+                <p class="fragment fade-right" data-fragment-index="1"> Time </p>
+                <ul class="fragment" data-fragment-index="1" style="list-style-type: circle;">
+                  <li> as soon as possible </li>
+                </ul>
+              </li>
+
+              <li class="fragment fade-right" data-fragment-index="2">
+                <p class="fragment fade-right" data-fragment-index="2"> Cost </p>
+                <ul class="fragment" data-fragment-index="2" style="list-style-type: circle;">
+                  <li> non-profit </li>
+                  <li> for low-income countries </li>
+                </ul>
+              </li>
+
+              <li class="fragment fade-right" data-fragment-index="3">
+                <p class="fragment" data-fragment-index="3"> Scope </p>
+                <ul class="fragment" data-fragment-index="3" style="list-style-type: circle;">
+                  <li> a <b>safe</b> vaccine with least side-effects </li>
+                  <li> regulatory requirements of different <b>govt.s</b> </li>
+                  <li> govt.s require detailed <b>documentation</b> and contracts </li>
+                </ul>
+              </li>
+            </ul>
+          </section>
+
+          <section>
+            <div style="display: flex; gap: 1em; height: 100%;">
+
+              <div style="flex: 1;">
+                <h2> Methodology </h2>
+                <ul class="fragment fade-right" data-fragment-index="1" style="font-size: 1.5rem;">
+                  <li> risk/complexity management </li>
+                  <li> detailed documentation </li>
+                  <li> large number of stakeholders </li>
+                  <li> time is of the essence </li>
+                  <li> iterative development and testing </li>
+                  <li class="fragment fade-right" data-fragment-index="2" style="margin-top: 2em;">
+                    <p class="fragment fade-right" data-fragment-index="2"> <b>highly parallelized workflow; at the same time they are</b> </p>
+                    <ul class="fragment" data-fragment-index="2" style="list-style-type: circle;">
+                      <li> managing govt. contracts </li>
+                      <li> designing vaccine </li>
+                      <li> testing three different phases </li>
+                      <li> upscaling manufacturing capacity </li>
+                    </ul>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="fragment fade-left" style="flex: 1; display: flex; flex-direction: column; align-items: center;">
+                <img style="flex: 1;" src="assets/timeline.png" width="85%">
+                <img style="flex: 1;" src="assets/rup.png" width="85%">
+              </div>
+
+            </div>
+          </section>
+
+          <section data-auto-animate data-auto-animate-id="timeline">
+            <h2> Timeline </h2>
+            <table style="font-size: 1.5rem;">
+              <tbody>
+
+                <tr class="fragment fade-right" data-fragment-index="0"> <th> Inception </th> <th> </th> </tr>
+                <tr class="fragment" data-fragment-index="1">
+                  <td style="border: none;">
+                    <ul>
+                      <li> January 2020  </li>
+                    </ul>
+                  </td>
+                  <td style="border: none;">
+                    <ul style="list-style-type: none;">
+                      <li> Oxford begins vaccine development </li>
+                    </ul>
+                  </td>
+                </tr>
+
+                <tr class="fragment fade-right" data-fragment-index="0"> <th> Elaboration </th> <th> </th> </tr>
+                <tr class="fragment" data-fragment-index="2">
+                  <td style="border: none;">
+                    <ul>
+                      <li> 23 April 2020 </li>
+                      <li> 30 April 2020 </li>
+                    </ul>
+                  </td>
+                  <td style="border: none;">
+                    <ul style="list-style-type: none;">
+                      <li> First human clinical trial begins (Phase I/II) </li>
+                      <li> Oxford and AstraZeneca announce partnership    </li>
+                    </ul>
+                  </td>
+                </tr>
+
+                <tr class="fragment fade-right" data-fragment-index="0"> <th> Construction </th> <th> </th> </tr>
+                <tr class="fragment" data-fragment-index="3">
+                  <td style="border: none;">
+                    <ul>
+                      <li> May 2020    </li>
+                      <li> June 2020   </li>
+                      <li> August 2020 </li>
+                    </ul>
+                  </td>
+                  <td style="border: none;">
+                    <ul style="list-style-type: none;">
+                      <li> Phase II/III trial begins              </li>
+                      <li> Phase III trial in Brazil begins       </li>
+                      <li> Large Phase III trial in the US begins </li>
+                    </ul>
+                  </td>
+                </tr>
+
+                <tr class="fragment fade-right" data-fragment-index="0"> <th> Transition </th> <th> </th> </tr>
+                <tr class="fragment" data-fragment-index="4">
+                  <td style="border: none;">
+                    <ul>
+                      <li> 23 November 2020 </li>
+                      <li> 30 December 2020 </li>
+                    </ul>
+                  </td>
+                  <td style="border: none;">
+                    <ul style="list-style-type: none;">
+                      <li> Initial efficacy results announced </li>
+                      <li> UK regulatory approval             </li>
+                    </ul>
+                  </td>
+                </tr>
+
+              </tbody>
+            </table>
+          </section>
+
+        </section>
+
+        <section class="siabul">
+
+          <section data-auto-animate data-auto-animate-id="risk">
+            <h2 style="font-size:3em;"> Risk Assessment </h2>
+          </section>
+          <section data-auto-animate data-auto-animate-id="risk">
+            <h2> Risk Assessment </h2>
+            <table style="font-size: 1.5rem;">
+              <tbody>
+                <tr> <th> TYPE                  </th> <th> RISK                                                             </th> <th> IMPACT                                  </th> <th> LEVEL </th> </tr>
+                <tr> <td> Financial / technical </td> <td> Phase 3 and manufacturing funded before efficacy was proven      </td> <td> Money at stake before results           </td> <td> High </td> </tr>
+                <tr> <td> Reputational          </td> <td> Global delivery at record speed; presidents calling for dates    </td> <td> Worldwide "fishbowl" scrutiny </td> <td> High </td> </tr>
+                <tr> <td> Operational           </td> <td> Trials and manufacturing in parallel; each government adds rules </td> <td> Complexity grows with every customer    </td> <td> High </td> </tr>
+                <tr> <td> Scheduling            </td> <td> US contract moved from BARDA to DOD; race for CMO capacity       </td> <td> Rework and possible delays              </td> <td> High </td> </tr>
+                <tr> <td> People                </td> <td> No in-house PM with vaccine and government-contract experience   </td> <td> Slow start; strain on other projects    </td> <td> Medium </td> </tr>
+              </tbody>
+            </table>
+          </section>
+
+          <section>
+            <h2> Mitigation &amp; Contingency </h2>
+            <div style="display: flex; align-items: top; gap: 1em;">
+              <div style="flex: 1;">
+                <p class="fragment fade-right" data-fragment-index="1"> Proactive </p>
+                <ul class="fragment" data-fragment-index="1" style="font-size: 1.5rem;">
+                  <li> PMO set up in one week on the PMBOK Guide </li>
+                  <li> Risk management as a core PMO role </li>
+                  <li> Frequent contact with senior leaders </li>
+                  <li> Experienced staff, plus an outside hire in a week </li>
+                </ul>
+              </div>
+
+              <div style="flex: 1;">
+                <p class="fragment fade-left" data-fragment-index="2"> Contingency </p>
+                <ul class="fragment" data-fragment-index="2" style="font-size: 1.5rem;">
+                  <li> Contract switch: pause BARDA talks, rework with the DOD, PMO absorbs the change </li>
+                  <li> Capacity race: sign several CMOs across regions and run supply in parallel </li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+        </section>
+
+        <section class="mirazul">
+
+          <section data-auto-animate data-auto-animate-id="stack">
+            <h2 style="font-size:3em;"> Technology Stack </h2>
+          </section>
+          <section data-auto-animate data-auto-animate-id="stack">
+            <h2> Technology Stack </h2>
+            <center>
+              <div style="display: flex;">
+                <ul class="fragment fade-right gap" style="flex: 2;">
+                  <li> PM SOFTWARE
+                    <ul>
+                      <li> <b>Planisware</b>: schedule, risk </li>
+                    </ul>
+                  </li>
+
+                  <li> FINANCE / ERP
+                    <ul>
+                      <li> <b>SAP</b>: billing, cost codes </li>
+                    </ul>
+                  </li>
+
+                  <li> COMMUNICATION
+                    <ul>
+                      <li> <b>Teams</b> (inside), <b>Zoom</b> (outside) </li>
+                    </ul>
+                  </li>
+                </ul>
+
+                <ul class="fragment fade-left gap" style="flex: 1;">
+                  <li> VERSION CONTROL
+                    <ul>
+                      <li>Veeva Vault</li>
+                    </ul>
+                  </li>
+
+                  <li> CLINICAL TRIALS
+                    <ul>
+                      <li>Veeva CTMS</li>
+                    </ul>
+                  </li>
+
+                  <li> QUALITY & PMO
+                    <ul>
+                      <li>PMBOK Guide, Veeva QMS</li>
+                    </ul>
+                  </li>
+                </ul>
+              </div>
+            </center>
+          </section>
+
+        </section>
+
+        <section class="2hin">
+
+          <section data-auto-animate data-auto-animate-id="cost">
+            <h2 style="font-size:3em;">  Cost &amp; ROI </h2>
+          </section>
+          <section data-auto-animate data-auto-animate-id="cost">
+            <h2> Cost &amp; ROI </h2>
+            <table class="no_border">
+              <tbody>
+                <tr>
+                  <th class="fragment fade-right" data-fragment-index="1"> $1.2B </th>
+                  <th class="fragment fade-left" data-fragment-index="3"> $3-4 </th>
+                </tr>
+                <tr>
+                  <td class="fragment" data-fragment-index="1"> US BARDA funding (May 2020); budget built bottom-up with cost codes </td>
+                  <td class="fragment" data-fragment-index="3"> Price per dose, sold at cost: low profit by design </td>
+                </tr>
+
+                <tr>
+                  <th class="fragment fade-right" data-fragment-index="2"> ~$3.9B </th>
+                  <th class="fragment fade-left" data-fragment-index="4"> 1B+ </th>
+                </tr>
+                <tr>
+                  <td class="fragment" data-fragment-index="2"> Vaxzevria sales in 2021; “modest profit” on new orders from Nov 2021 </td>
+                  <td class="fragment" data-fragment-index="4"> Doses to 170 countries: the real return is lives and reputation </td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+
+        </section>
+
+        <section class="fairoze">
+          <section data-auto-animate data-auto-animate-id="conclusion">
+            <h2 style="font-size:3em;"> RUP DRAWBACKS &amp; SOLUTIONS </h2>
+          </section>
+          <section data-auto-animate data-auto-animate-id="conclusion">
+            <h2> RUP DRAWBACKS &amp; SOLUTIONS </h2>
+            <table style="font-size: 1.1rem;">
+              <thead>
+                <tr> <th> DRAWBACK                 </th> <th> IN THIS PROJECT                                                                                                                                </th> <th> SOLUTION </th> </tr>
+              </thead>
+              <tbody>
+                <tr> <td> Heavy, slow setup        </td> <td> A full PMO takes ~2 years; they had 1 week                                                                                                     </td> <td> Tailored it: kept only 4 PMO roles Schedule & budget, Contract management ,Team guidance & Risk management </td> </tr>
+                <tr> <td> Assumes fixed scope      </td> <td> New governments kept joining, each with its own rules. The US contract moved from BARDA to the DOD mid-negotiation, so they had to start over. </td> <td> Adapt constantly: keep the structure, flexible the plans </td> </tr>
+                <tr> <td> Parallel work is risky   </td> <td> Trials and production ran at the same time. If the trial fails, the investment made in the production process could be lost.                   </td> <td> Risk management as a dedicated PMO role, plus frequent contact with senior leadership. </td> </tr>
+                <tr> <td> Detailed planning burden </td> <td> Needed a master schedule and bottom-up budgets                                                                                                 </td> <td> Brought in an experienced master scheduler </td> </tr>
+                <tr> <td> Needs specialised people </td> <td> No in-house vaccine + government PM                                                                                                            </td> <td> They hired Tina Guina from outside who onboarded in one week. </td> </tr>
+                <tr> <td> PM role too broad        </td> <td> One PM couldn't run the project and the contracts                                                                                              </td> <td> Separate contract office inside the PMO, so PM can focus on the team                                  </td> </tr>
+                <tr> <td> Ignores team well-being  </td> <td> 24/7 work under global pressure.                                                                                                               </td> <td> A shared mission kept the team motivated. Rotating shifts, backups for key roles and workload checks. </td> </tr>
+              </tbody>
+            </table>
+          </section>
+        </section>
+
+        <section class="end">
+          <section data-auto-animate data-auto-animate-id="ty" data-autoslide="3000">
+            <h1> Thank You </h1>
+          </section>
+          <section data-auto-animate data-auto-animate-id="ty" data-autoslide="3000">
+            <h1> Thank You </h1>
+            <p style="font-size: 1.5rem;" id="trivia"></p>
+        </section>
+
+      </div>
+    </div>
+
+    <script src="dist/reveal.js"></script>
+    <script src="dist/plugin/zoom.js"></script>
+    <script src="dist/plugin/notes.js"></script>
+    <script src="dist/plugin/search.js"></script>
+    <script src="dist/plugin/markdown.js"></script>
+    <script src="dist/plugin/highlight.js"></script>
+    <script>
+
+    const trivia = [
+      "The vaccine was designed over a weekend",
+      "They had already been preparing for an unknown pandemic",
+      "The first clinical vaccine batch was manufactured at Oxford",
+      "Manufacturing started before the vaccine was proven effective",
+      "There was an unexpected dosing error in the clinical trials",
+      "The trials were temporarily suspended",
+      "The team celebrated the first efficacy results with champagne over Zoom",
+      "Two billion doses reached more than 170 countries",
+    ];
+
+    const element = document.getElementById("trivia");
+    let index = 0;
+
+    element.textContent = trivia[index];
+
+    setInterval(() => {
+      element.classList.add("changing");
+
+      setTimeout(() => {
+        index = (index + 1) % trivia.length;
+        element.textContent = trivia[index];
+        element.classList.remove("changing");
+      }, 400);
+
+    }, 5000);
+
+    // Also available as an ES module, see: https://revealjs.com/initialization/
+    // import Reveal from 'reveal.js';
+    // import RevealZoom from 'reveal.js/plugin/zoom';
+    // import RevealNotes from 'reveal.js/plugin/notes';
+    // import RevealSearch from 'reveal.js/plugin/search';
+    // import RevealMarkdown from 'reveal.js/plugin/markdown';
+    // import RevealHighlight from 'reveal.js/plugin/highlight';
+
+    Reveal.initialize({
+      slideNumber: true,
+      width: 1080,
+      height: 700,
+      autoAnimateDuration: 0.7,
+
+      controls: true,
+      progress: true,
+      center: true,
+      hash: true,
+
+      // Learn about plugins: https://revealjs.com/plugins/
+      plugins: [RevealZoom, RevealNotes, RevealSearch, RevealMarkdown, RevealHighlight],
+    });
+    </script>
+  </body>
+</html>
